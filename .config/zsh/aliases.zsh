@@ -13,7 +13,7 @@ alias freec="free -h | bat -l cpuinfo -p"
 # quality of life
 alias ls="eza -h --color=auto --group-directories-first"
 alias la="eza -lah --color=auto --all --git --group-directories-first"
-alias lsbc="lsblk | bat -l conf -p"
+alias lsbc="lsblk -o NAME,SIZE,TYPE,FSTYPE,MOUNTPOINT | bat -l conf -p"
 alias cat="bat"
 # Because of a name clash in debian based distros
 if command -v batcat >/dev/null 2>&1; then
