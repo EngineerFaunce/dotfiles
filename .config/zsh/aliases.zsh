@@ -1,9 +1,9 @@
 # For a full list of active aliases, run `alias`.
 
 # quick access to configs
-alias zshconfig="hx $HOME/.zshrc"
-alias hxconfig="hx $HOME/.config/helix/config.toml"
-alias wezconfig="hx $HOME/.config/wezterm/wezterm.lua"
+alias zshconfig="$EDITOR $HOME/.zshrc"
+alias hxconfig="$EDITOR $HOME/.config/helix/config.toml"
+alias wezconfig="$EDITOR $HOME/.config/wezterm/wezterm.lua"
 
 # safer coreutils
 alias rm="rm -Iv"
