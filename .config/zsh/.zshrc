@@ -30,6 +30,10 @@ for p in zsh-patina; do
   fi
 done
 
+# Source additional, untracked settings that must be applied before oh-my-zsh
+PRE_OMZ_SETTINGS="$XDG_CONFIG_HOME/zsh/.zshrc.d/.zshrc.pre-omz.zsh"
+[ -f "$PRE_OMZ_SETTINGS" ] && source "$PRE_OMZ_SETTINGS"
+
 zle -N menu-search
 zle -N recent-paths
 
